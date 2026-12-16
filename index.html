@@ -1,1 +1,117 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Bloorcourt Marketplace | ARC369 Studio Proposal</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A neighbourhood space to share, exchange, and gather."><meta http-equiv="refresh" content="0; url=./arc369-site/index.html"></head><body><p><a href="./arc369-site/index.html">Open Bloorcourt Marketplace</a></p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Bloorcourt Marketplace — a neighbourhood space to share, exchange, and gather." />
+  <meta name="theme-color" content="#0b3429" />
+  <title>Bloorcourt Marketplace | ARC369 Studio Proposal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Bloorcourt Marketplace home"><span>BLOORCOURT</span><small>MARKETPLACE</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#visit">Visit</a><a href="#about">About</a><a href="#vendors">Vendors &amp; Hosts</a><a href="#calendar">Calendar</a><a href="#board">Neighbourhood Board</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow light">A PLACE FOR THE NEIGHBOURHOOD</span>
+        <span class="gold-rule"></span>
+        <p class="welcome">Welcome to</p>
+        <h1>Bloorcourt Marketplace</h1>
+        <p class="hero-sub">A neighbourhood space to share, exchange, and gather.</p>
+        <div class="hero-actions"><a class="button button-light" href="#visit">Explore as a Visitor</a><a class="button button-dark" href="#vendors">Explore as a Vendor or Host</a></div>
+      </div>
+      <div class="hero-bottom">
+        <a href="#visit"><strong>What’s on ↗</strong><span>Find markets, workshops,<br>and neighbourhood events.</span></a>
+        <a href="#planner"><strong>Plan your setup ↗</strong><span>Choose a garage bay, furniture,<br>or both.</span></a>
+        <a href="#board"><strong>Neighbourhood Board ↗</strong><span>See what neighbours are<br>sharing and organising.</span></a>
+      </div>
+    </section>
+
+    <section class="section visit-section" id="visit">
+      <div class="section-heading"><div><span class="eyebrow">WHAT’S ON</span><h2>Visit</h2><p>Find workshops, pop-ups, and gatherings in the plaza.</p></div><a class="text-link" href="#calendar">View calendar ↗</a></div>
+      <div class="two-col visit-grid">
+        <div><h3>Upcoming workshops<br>&amp; events</h3><p>See what’s coming up at the marketplace. The plaza is a place to stop by and spend time between events, too.</p><a class="button button-dark" href="#calendar">Explore the calendar</a></div>
+        <div class="soft-card empty-state"><span class="round-icon">▣</span><h3>No events scheduled yet</h3><p>Check back for new dates. The plaza is a place to stop by and spend time between events, too.</p></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><div><span class="eyebrow">HOW IT STARTED</span><h2>About Bloorcourt Marketplace</h2><p>From a parking lot to a neighbourhood space to share, exchange, and gather.</p></div></div>
+      <div class="two-col about-grid">
+        <article><span class="eyebrow">HOW IT STARTED</span><h3>Inspired by Bloorcourt</h3><p>The Marketplace takes its cues from things neighbours already do: pulling benches out onto the sidewalk, holding garage sales, and leaving books for someone else to find. It brings those everyday exchanges together in a public plaza near Ossington Station.</p></article>
+        <article class="soft-card"><span class="eyebrow">HOW PEOPLE USE IT</span><h3>A place to make your own</h3><p>Garage bays open onto the plaza, and movable furniture gives neighbours, local businesses, and community groups room to set up a stall, host a workshop, or swap books. The plaza is also a place to meet someone or sit for a while between events.</p></article>
+      </div>
+    </section>
+
+    <section class="section vendors-section" id="vendors">
+      <div class="section-heading"><div><span class="eyebrow">MAKE SOMETHING HAPPEN</span><h2>Vendors &amp; Hosts</h2><p>Find the tools to plan a pop-up or workshop, connect with your community, and bring your ideas to life.</p></div></div>
+      <div class="feature-links"><a class="feature-link dark-feature" href="#planner"><strong>Plan your setup</strong><span>↗</span></a><a class="feature-link" href="#ideas"><strong>Browse setup ideas</strong><span>↗</span></a></div>
+      <div class="soft-card office-teaser"><div><span class="eyebrow">SECOND FLOOR</span><h3>Upstairs office rentals</h3><p>Short-term workspace for local businesses and neighbourhood groups.</p></div><a class="button button-outline" href="#office">Explore office rentals ↗</a></div>
+    </section>
+
+    <section class="section calendar-section" id="calendar">
+      <div class="section-heading"><div><span class="eyebrow">PLAN A VISIT</span><h2>Marketplace Calendar</h2><p>Explore upcoming workshops, markets, and gatherings. Select a date to see what’s on.</p></div></div>
+      <div class="calendar-layout">
+        <div class="calendar-card"><div class="calendar-top"><h3 id="monthLabel">December 2026</h3><div><button id="prevMonth" aria-label="Previous month">‹</button><button id="nextMonth" aria-label="Next month">›</button></div></div><div class="calendar-grid" id="calendarGrid"></div></div>
+        <aside class="soft-card selected-day"><span class="eyebrow">SELECTED DAY</span><h3 id="selectedDate">Saturday,<br>December 19</h3><hr><span class="round-icon">▣</span><h4>No events scheduled</h4><p>There are no public events listed for this date.</p><small>Choose another date to keep exploring.</small></aside>
+      </div>
+    </section>
+
+    <section class="section planner-section" id="planner">
+      <div class="section-heading"><div><span class="eyebrow">VENDORS &amp; HOSTS</span><h2>Plan your setup</h2><p>Choose a date, pick a space, then add the pieces you need.</p></div></div>
+      <div class="planner-steps">
+        <div class="step-block"><span class="eyebrow">01 · CHOOSE YOUR DATE</span><label for="bookingDate">Date</label><input id="bookingDate" type="date"><small>Availability appears after you choose a date.</small></div>
+        <div class="step-block"><span class="eyebrow">02 · CHOOSE YOUR SPACE</span><div class="space-options"><label class="choice"><input type="radio" name="space" value="Garage bay only" checked><span><b>Garage bay only</b><small>Reserve a bay for your own setup.</small></span></label><label class="choice"><input type="radio" name="space" value="Furniture only in the plaza"><span><b>Furniture only in the plaza</b><small>Set up in the open plaza.</small></span></label><label class="choice"><input type="radio" name="space" value="Garage bay + furniture"><span><b>Garage bay + furniture</b><small>Fit out a bay with pieces from the catalogue.</small></span></label></div></div>
+        <div class="step-block"><div class="catalogue-heading"><div><span class="eyebrow">03 · ADD FURNITURE</span><h3>Furniture catalogue</h3><p>Explore the pieces and add what you need to your setup.</p></div><span class="catalogue-count">13 pieces</span></div><div class="planner-layout"><div class="product-grid" id="productGrid"></div><aside class="soft-card selection-summary"><span class="eyebrow">SELECTION SUMMARY</span><h3>Your setup</h3><div id="selectionList" class="selection-list">Nothing selected yet</div><div class="summary-total" id="summaryTotal">0 pieces selected</div><button class="button button-dark full" id="reviewButton">Review setup ↗</button></aside></div></div>
+      </div>
+    </section>
+
+    <section class="section ideas-section" id="ideas">
+      <div class="section-heading"><div><span class="eyebrow">START WITH AN IDEA</span><h2>Setup ideas</h2><p>See how the same pieces can work together. Pick a starting point and make it your own.</p></div></div>
+      <div class="idea-grid">
+        <article class="idea-card"><img src="assets/setup-covered.jpg" alt="Covered pop-up setup sketch"><h3>Covered pop-up</h3><span class="eyebrow">PARTS USED</span><p>Canopy + display counter</p></article>
+        <article class="idea-card"><img src="assets/setup-community.jpg" alt="Community table setup sketch"><h3>Community table</h3><span class="eyebrow">PARTS USED</span><p>Table + cube seating</p></article>
+        <article class="idea-card"><img src="assets/setup-market.jpg" alt="Plaza market event setup sketch"><h3>Plaza market event</h3><span class="eyebrow">PARTS USED</span><p>Canopy + counter + cube seating</p></article>
+        <article class="idea-card"><img src="assets/setup-movie.jpg" alt="Movie night setup sketch"><h3>Movie night</h3><span class="eyebrow">PARTS USED</span><p>Canopy + counter + cube seating</p></article>
+      </div>
+      <div class="note-strip">Choose a date in Plan your setup to see what’s available, then adjust the pieces as needed.</div>
+    </section>
+
+    <section class="section office-section" id="office">
+      <div class="office-hero"><div><span class="gold-rule"></span><h2>Office rentals</h2><p>Workspace for local businesses and neighbourhood groups.</p></div><img src="assets/office-main.jpg" alt="Architectural rendering of the marketplace second-floor offices"></div>
+      <form class="soft-card rental-form" id="rentalForm"><span class="eyebrow">RENTAL REQUEST</span><h3>Find a workspace</h3><p>Tell us when you need it and how many people it’s for.</p><div class="form-grid"><label>Start date<input type="date" required></label><label>End date<input type="date" required></label><label>Group size<select required><option value="">Select group size</option><option>1–2 people</option><option>3–5 people</option><option>6–10 people</option><option>11+ people</option></select></label></div><button class="button button-dark" type="submit">Request a workspace ↗</button><p class="form-feedback" id="rentalFeedback" role="status"></p></form>
+      <div class="office-location"><h3>Where it is</h3><p>The offices are on the second floor, above the market bays.</p><img src="assets/office-wide.jpg" alt="Long architectural elevation of the marketplace building"></div>
+    </section>
+
+    <section class="section board-section" id="board">
+      <div class="section-heading"><div><span class="eyebrow">COMMUNITY NOTICES</span><h2>Neighbourhood Board</h2><p>Share a notice and see what’s happening around Bloorcourt.</p></div><a class="text-link" href="#noticeForm">Write a notice ↓</a></div>
+      <div class="two-col board-layout"><div><h3>On the board</h3><p>A shared noticeboard for neighbours, local businesses, and the Bloorcourt BIA.</p><div class="notice-list" id="noticeList"><div class="soft-card empty-notice"><span class="round-icon">▤</span><h4>No notices posted yet</h4><p>Be the first to share something with neighbours.</p></div></div></div><form class="soft-card notice-form" id="noticeForm"><h3>Write a notice</h3><p>What would you like to tell your neighbours?</p><label>Notice title<input id="noticeTitle" maxlength="70" placeholder="Add a short title" required></label><label>Your message<textarea id="noticeMessage" maxlength="300" placeholder="Type your notice here…" required></textarea></label><div class="word-count" id="wordCount">0 / 50 words</div><button class="button button-dark" type="submit">Post notice</button><p class="form-feedback" id="noticeFeedback" role="status"></p></form></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><div><h2>Contact</h2><p>Find the right place for your question or request.</p></div></div>
+      <div class="contact-grid"><article><h3>Visiting</h3><p>See what’s happening in the plaza.</p><a class="button button-dark full" href="#visit">Visiting</a></article><article><h3>Hosting</h3><p>Find options for a stall, workshop, or workspace.</p><a class="button button-dark full" href="#vendors">Hosting</a></article><article><h3>Neighbourhood notices</h3><p>Share a short update with your neighbours.</p><a class="button button-dark full" href="#board">Neighbourhood Board</a></article></div>
+    </section>
+
+    <section class="section review-section hidden" id="review">
+      <a class="back-link" href="#planner">← Back to Plan your setup</a><span class="eyebrow">BOOKING DETAILS</span><h2>Review booking</h2><p>Check the details before you confirm.</p><div class="review-card"><div><span class="eyebrow">DATE &amp; TIME</span><strong id="reviewDate">Not selected</strong><span class="eyebrow">SPACE</span><strong id="reviewSpace">Not selected</strong></div><div><span class="eyebrow">FURNITURE</span><div id="reviewFurniture">No furniture selected</div></div></div><div class="review-actions"><a class="button button-outline" href="#planner">Edit setup</a><button class="button button-dark" id="confirmBooking">Confirm booking</button></div></section>
+
+    <section class="section confirmation-section hidden" id="confirmation"><span class="confirm-mark">✓</span><h2>Booking confirmed</h2><p>Your reservation is complete.</p><div class="review-card"><div><span class="eyebrow">DATE &amp; TIME</span><strong id="confirmedDate"></strong><span class="eyebrow">SPACE</span><strong id="confirmedSpace"></strong></div><div><span class="eyebrow">FURNITURE</span><div id="confirmedFurniture"></div></div></div><a class="button button-dark" href="#home">Back to marketplace ↗</a></section>
+  </main>
+
+  <footer class="site-footer"><span>BLOORCOURT MARKETPLACE</span><span>ARC369 Studio Proposal</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
